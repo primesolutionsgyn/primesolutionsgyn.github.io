@@ -30,6 +30,8 @@ ao rascunho (<code>video.upload</code>). No YouTube: identidade do canal e métr
 <p>Roteiros, imagens, narrações, vídeos e textos de publicação criados pelo operador, guardados em pastas locais. Podem incluir material gerado com apoio de IA.</p>
 <h3>d) Registros operacionais</h3>
 <p>Histórico de produção, de publicações e de métricas, guardado localmente para o operador acompanhar resultados. Os registros de eventos <strong>não contêm tokens nem senhas</strong>.</p>
+<h3>e) Pesquisa em fontes públicas</h3>
+<p>Para escolher temas, o Hub consulta assuntos em alta e informações públicas de vídeos (título, canal e números), sem identificar quem assiste ou comenta.</p>
 </div>
 <p><strong>O que não tratamos:</strong> o Hub não lê nem armazena o conteúdo dos comentários, nem dados de espectadores ou seguidores individuais; não coleta dados de crianças; não faz perfilamento; não usa publicidade.</p>
 
@@ -40,18 +42,19 @@ recuperação de dados do aplicativo. Bases legais (LGPD, art. 7º): execução 
 <h2>4. Compartilhamento</h2>
 <ul>
 <li><strong>Não vendemos</strong> nem cedemos dados a terceiros para publicidade ou outros fins.</li>
-<li>Os dados trafegam apenas entre o computador do operador e as <strong>APIs oficiais</strong> das plataformas conectadas (TikTok, Google/YouTube, Meta).</li>
+<li>Os dados das contas conectadas trafegam apenas entre o computador do operador e as <strong>APIs oficiais</strong> das plataformas conectadas (TikTok, Google/YouTube, Meta).</li>
 <li>O texto de roteiros e prompts pode ser enviado a serviços escolhidos pelo operador para produzir conteúdo (por exemplo, síntese de voz e assistentes de IA). Esse material é conteúdo editorial próprio, não dados pessoais de terceiros.</li>
+<li>As cópias de segurança, sem credenciais, podem ser guardadas no Google Drive do operador, em pasta privada.</li>
 <li>Não há telemetria: o aplicativo não envia dados de uso a ninguém.</li>
 </ul>
 
 <h2>5. Armazenamento, retenção e segurança</h2>
-<p>Os dados ficam no computador do operador e em cópias de segurança locais, que <strong>excluem credenciais</strong>. Tokens são mantidos enquanto a conexão estiver ativa e removidos quando expiram, são revogados ou o operador os apaga.
-Métricas e registros ficam guardados enquanto forem úteis ao acompanhamento do canal e podem ser apagados a qualquer momento pelo operador. Medidas: cofre protegido pelo sistema, gravação atômica de arquivos, ausência de segredos em logs e no código.</p>
+<p>Os dados ficam no computador do operador e em cópias de segurança, no próprio computador e numa pasta privada do Google Drive do operador, que <strong>excluem credenciais</strong>. Tokens são mantidos enquanto a conexão estiver ativa e removidos quando expiram, são revogados ou o operador os apaga.
+Métricas e registros ficam guardados enquanto forem úteis ao acompanhamento do canal e podem ser apagados a qualquer momento pelo operador. As cópias de segurança são lacradas e guardadas até serem descartadas, sem prazo fixo. Medidas: cofre protegido pelo sistema, gravação atômica de arquivos, ausência de segredos em logs e no código.</p>
 
 <h2>6. Seus direitos e como revogar o acesso</h2>
 <p>Você pode, a qualquer momento: <strong>revogar o acesso</strong> do aplicativo no TikTok (Configurações → Segurança e permissões → Aplicativos), na conta Google (myaccount.google.com/permissions) ou nas Integrações da Meta;
-e, pelo contato abaixo, exercer os direitos da LGPD — confirmação, acesso, correção, anonimização, eliminação, portabilidade e informação sobre compartilhamento. Ao receber a revogação ou um pedido de eliminação, o operador apaga os tokens do cofre e os dados associados. O passo a passo está em <a href="exclusao-de-dados.html">Exclusão de dados</a>.</p>
+e, pelo contato abaixo, exercer os direitos da LGPD — confirmação, acesso, correção, anonimização, eliminação, portabilidade e informação sobre compartilhamento. Ao receber a revogação ou um pedido de eliminação, o operador apaga, em até 15 dias, os tokens do cofre e os dados associados que estão em uso; as cópias de segurança seguem a regra descrita na página de exclusão. O passo a passo está em <a href="exclusao-de-dados.html">Exclusão de dados</a>.</p>
 
 <h2>7. Crianças</h2>
 <p>O aplicativo e este site não são dirigidos a menores de 13 anos e não coletam intencionalmente dados deles.</p>
@@ -65,10 +68,10 @@ e, pelo contato abaixo, exercer os direitos da LGPD — confirmação, acesso, c
 <p><strong>What this is.</strong> Hub Viral 360 is a desktop application operated by its developer to produce and publish short videos on the developer's <em>own</em> channels. It is not offered to third parties; it has no registered users, and this website has no login, forms, cookies, trackers or analytics.</p>
 <p><strong>Data we handle.</strong> (a) Access tokens and app keys for the operator's own YouTube, Facebook, Instagram and TikTok accounts, stored in a local Windows-protected vault (DPAPI), outside source control, backups and logs; never displayed.
 (b) Account data returned by the platforms: on TikTok, the connected account's identifier and display name (<code>user.info.basic</code>), the list of the account's own videos with public counts — views, likes, comments, shares (<code>video.list</code>) — and uploading videos to the draft inbox (<code>video.upload</code>).
-(c) Content produced by the operator (scripts, images, narration, videos), stored locally, possibly AI-assisted. (d) Local operational records that never contain tokens or passwords.
+(c) Content produced by the operator (scripts, images, narration, videos), stored locally, possibly AI-assisted. (d) Operational records that never contain tokens or passwords. (e) Public research data used to choose topics: trending subjects and public video information (title, channel, counts), without identifying viewers or commenters.
 We do <strong>not</strong> read or store comment text or data about individual viewers or followers, collect children's data, profile people or show ads.</p>
-<p><strong>Purposes and sharing.</strong> Data is used only to connect to the platforms with the account holder's consent, upload and publish the operator's videos, measure the performance of the operator's own videos, and keep the app secure and recoverable. We do not sell data. Data travels only between the operator's computer and the platforms' official APIs; script text may be sent to services the operator chooses (e.g. speech synthesis, AI assistants) — editorial content, not third-party personal data. No telemetry.</p>
-<p><strong>Retention, security, rights.</strong> Data stays on the operator's computer and local backups that exclude credentials. Tokens are kept while the connection is active and removed when they expire, are revoked or are deleted. You can revoke access at any time in TikTok (Settings → Security &amp; permissions → Apps), in your Google account, or in Meta's integrations, and contact us to exercise your rights under Brazil's LGPD (access, correction, deletion, portability, information on sharing). On revocation or a deletion request, the tokens and associated data are erased; see <a href="exclusao-de-dados.html">Data deletion</a>. From Meta (Facebook and Instagram) the app receives only the operator's own Page and professional account identifiers and names, the identifiers, links, status and times of its own posts, and aggregate counts for those posts. The service is not directed to children under 13.</p>
+<p><strong>Purposes and sharing.</strong> Data is used only to connect to the platforms with the account holder's consent, upload and publish the operator's videos, measure the performance of the operator's own videos, and keep the app secure and recoverable. We do not sell data. Connected-account data travels only between the operator's computer and the platforms' official APIs; script text may be sent to services the operator chooses (e.g. speech synthesis, AI assistants) — editorial content, not third-party personal data. Backups, without credentials, may be kept in a private folder of the operator's Google Drive. No telemetry.</p>
+<p><strong>Retention, security, rights.</strong> Data stays on the operator's computer and in backups (on that computer and in a private Google Drive folder) that exclude credentials; backups are sealed and kept until discarded, with no fixed term. Tokens are kept while the connection is active and removed when they expire, are revoked or are deleted. You can revoke access at any time in TikTok (Settings → Security &amp; permissions → Apps), in your Google account, or in Meta's integrations, and contact us to exercise your rights under Brazil's LGPD (access, correction, deletion, portability, information on sharing). On revocation or a deletion request, the tokens and associated data in use are erased within 15 days; for backups, see <a href="exclusao-de-dados.html">Data deletion</a>. From Meta (Facebook and Instagram) the app receives only the operator's own Page and professional account identifiers and names, the identifiers, links, status and times of its own posts, and aggregate counts for those posts. The service is not directed to children under 13.</p>
 </div>
 </main>
 <footer>© 2026 Washington Luiz. Hub Viral 360.</footer>
