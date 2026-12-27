@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hub Viral 360 — ferramenta de produção de vídeos curtos</title>
+<meta name="description" content="Hub Viral 360: aplicativo de desktop que ajuda o seu operador a produzir, revisar e publicar vídeos curtos nos próprios canais, com os dados e as credenciais guardados localmente.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><img src="assets/logo-1024.png" alt="Logotipo do Hub Viral 360"><strong>Hub Viral 360</strong>
+<nav><a href="index.html">Início</a><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a><a href="exclusao-de-dados.html">Exclusão de dados</a></nav></header>
+<main>
+<h1>Hub Viral 360</h1>
+<p>O Hub Viral 360 é um aplicativo de desktop (Windows) que organiza a produção de vídeos curtos verticais: tema, roteiro, imagens, narração, renderização, revisão e publicação.
+Ele é operado pelo seu desenvolvedor para gerir os <strong>próprios canais</strong> (hoje, o canal <em>Mistérios da Bíblia 360</em>) e <strong>não é um serviço aberto ao público</strong>:
+não há cadastro de usuários, contas, anúncios nem área de login neste site.</p>
+
+<h2>Como funciona</h2>
+<div class="card"><ul>
+<li><strong>Tudo roda no computador do operador.</strong> Roteiros, imagens, vídeos, registros e métricas ficam em pastas locais; a renderização é local.</li>
+<li><strong>Conexão oficial com as plataformas.</strong> Pelas APIs oficiais de YouTube, Facebook, Instagram e TikTok o Hub envia os vídeos do próprio operador e lê os números dos próprios vídeos. Ele só age depois de o operador autorizar a conexão, na tela de consentimento da plataforma.</li>
+<li><strong>Senhas e tokens ficam num cofre local</strong> protegido pelo Windows, fora de qualquer repositório de código; nunca são exibidos nem registrados em logs.</li>
+<li><strong>Publicação sob controle.</strong> O modo padrão é de teste (nada é publicado). A publicação real e a automação só são ligadas pelo operador. No TikTok, o padrão é enviar o vídeo ao <em>rascunho</em>: quem conclui a postagem, escolhe privacidade e interações é o operador, dentro do aplicativo do TikTok.</li>
+<li><strong>Conteúdo gerado com apoio de IA</strong> (roteiro, imagens, narração sintética) é identificado como tal quando a plataforma exige.</li>
+<li><strong>Sem telemetria.</strong> O Hub não envia dados de uso a terceiros nem vende dados.</li>
+</ul></div>
+
+<h2>Que dados as plataformas fornecem ao Hub</h2>
+<table>
+<tr><th>Plataforma</th><th>Para quê</th></tr>
+<tr><td>TikTok (Login Kit e Content Posting API)</td><td><code>user.info.basic</code>: confirmar a conta conectada; <code>video.upload</code>: enviar vídeos ao rascunho; <code>video.list</code>: ler a lista e os números públicos dos próprios vídeos (visualizações, curtidas, comentários, compartilhamentos).</td></tr>
+<tr><td>YouTube</td><td>Enviar vídeos do próprio canal e ler a identidade do canal e as métricas dos próprios vídeos.</td></tr>
+<tr><td>Facebook e Instagram (Meta)</td><td>Publicar na própria Página e conta profissional e ler as métricas desses conteúdos.</td></tr>
+</table>
+<p class="suave">Detalhes em <a href="privacidade.html">Política de Privacidade</a>. Regras de uso em <a href="termos.html">Termos de Serviço</a>.</p>
+
+<h2>Contato</h2>
+<p>Washington Luiz — misteriosdabiblia360@gmail.com</p>
+
+<div class="en">
+<h2>Hub Viral 360 (English summary)</h2>
+<p>Hub Viral 360 is a Windows desktop application that helps its operator produce, review and publish short vertical videos on the operator's <strong>own</strong> channels
+(currently the <em>Mistérios da Bíblia 360</em> channel). It is <strong>not a public service</strong>: there are no user accounts, sign-ups or ads. Everything runs locally; credentials are kept
+in a local Windows-protected vault; the app connects to YouTube, Facebook, Instagram and TikTok only through their official APIs and only after the operator grants consent on each platform's own screen.
+On TikTok the app requests <code>user.info.basic</code>, <code>video.upload</code> and <code>video.list</code>; videos are sent to the draft inbox and the operator finishes posting inside TikTok. No telemetry, no data sales.
+See the <a href="privacidade.html">Privacy Policy</a> and the <a href="termos.html">Terms of Service</a>.</p>
+</div>
+</main>
+<footer>© 2026 Washington Luiz. Hub Viral 360. Este site é estático: não usa cookies, rastreadores nem estatísticas de visita.</footer>
+</body></html>
